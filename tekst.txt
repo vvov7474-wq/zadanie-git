@@ -1,1 +1,2 @@
 pierwszy commit
+glowny branch
